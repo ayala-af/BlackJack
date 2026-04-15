@@ -1,0 +1,15 @@
+# Compiled binary
+blackjack
+*.exe
+*.out
+ 
+# Object files
+*.o
+*.obj
+ 
+# VS Code settings
+.vscode/
+ 
+# OS files
+.DS_Store
+Thumbs.db
